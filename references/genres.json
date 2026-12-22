@@ -1,0 +1,325 @@
+{
+  "version": "1.0.0",
+  "genres": {
+    "novel": {
+      "id": "novel",
+      "name": "小说 / 故事",
+      "en": "FICTION",
+      "desc": "有人物、有场景、有变化。重点是把一件事讲得让人想往下看。",
+      "structure": [
+        "开场定调",
+        "人物与处境",
+        "冲突推进",
+        "转折或发现",
+        "收束余味"
+      ],
+      "roles": [
+        {
+          "id": "opening",
+          "name": "开场定调",
+          "goal": "用场景或一个动作把读者带进来，定下语气"
+        },
+        {
+          "id": "character",
+          "name": "人物出场",
+          "goal": "让人物通过动作、对话、物件立起来"
+        },
+        {
+          "id": "scene",
+          "name": "场景铺展",
+          "goal": "把环境写具体，让情绪有地方落脚"
+        },
+        {
+          "id": "conflict",
+          "name": "冲突推进",
+          "goal": "让事情发生变化，人物被迫做出反应"
+        },
+        {
+          "id": "turn",
+          "name": "转折或发现",
+          "goal": "揭示之前藏着的东西，改变读者理解"
+        },
+        {
+          "id": "close",
+          "name": "收束余味",
+          "goal": "不解释，留下一个画面或一句话"
+        }
+      ],
+      "defaults": {
+        "paragraphs": 5,
+        "charsPerPara": 180
+      },
+      "styleHints": [
+        "先看见，再明白",
+        "让动作和对话承担叙事",
+        "少总结，多呈现"
+      ],
+      "fingerprint": {
+        "avgSentenceLength": [
+          12,
+          26
+        ],
+        "metaphorDensity": [
+          0.8,
+          4
+        ],
+        "dialogueRate": [
+          10,
+          45
+        ]
+      }
+    },
+    "essay": {
+      "id": "essay",
+      "name": "散文 / 随笔",
+      "en": "ESSAY",
+      "desc": "从一件小事、一处景、一个念头出发，写到人和日子。",
+      "structure": [
+        "起兴",
+        "铺陈",
+        "联想",
+        "回望",
+        "收束"
+      ],
+      "roles": [
+        {
+          "id": "opening",
+          "name": "起兴",
+          "goal": "从一个具体的景、物或瞬间开始"
+        },
+        {
+          "id": "develop",
+          "name": "铺陈",
+          "goal": "把细节展开，让读者看见、闻到、听见"
+        },
+        {
+          "id": "associate",
+          "name": "联想",
+          "goal": "由眼前事想到人、旧事、道理"
+        },
+        {
+          "id": "reflect",
+          "name": "回望",
+          "goal": "把视线收回到自己，带一点领悟"
+        },
+        {
+          "id": "close",
+          "name": "收束",
+          "goal": "轻轻收住，不把话说满"
+        }
+      ],
+      "defaults": {
+        "paragraphs": 4,
+        "charsPerPara": 160
+      },
+      "styleHints": [
+        "细节大于形容",
+        "景语即情语",
+        "结尾留白"
+      ],
+      "fingerprint": {
+        "avgSentenceLength": [
+          15,
+          32
+        ],
+        "metaphorDensity": [
+          0.5,
+          3.5
+        ],
+        "dialogueRate": [
+          0,
+          20
+        ]
+      }
+    },
+    "letter": {
+      "id": "letter",
+      "name": "书信 / 日记",
+      "en": "LETTER",
+      "desc": "对着一个人或自己说话，允许破碎、停顿和没说完。",
+      "structure": [
+        "称呼",
+        "近况",
+        "心事",
+        "回望",
+        "落款"
+      ],
+      "roles": [
+        {
+          "id": "opening",
+          "name": "称呼与开场",
+          "goal": "先叫一声对方，定下亲疏和语气"
+        },
+        {
+          "id": "news",
+          "name": "近况",
+          "goal": "说几件具体的小事，让日子有质感"
+        },
+        {
+          "id": "heart",
+          "name": "心事",
+          "goal": "说出真正想说的那层话，可以绕一点"
+        },
+        {
+          "id": "recall",
+          "name": "回望",
+          "goal": "想起过去的一件小事，与现在对照"
+        },
+        {
+          "id": "close",
+          "name": "落款",
+          "goal": "不隆重，像日常收尾"
+        }
+      ],
+      "defaults": {
+        "paragraphs": 4,
+        "charsPerPara": 150
+      },
+      "styleHints": [
+        "称呼定语气",
+        "允许不完整",
+        "具体小事最动人"
+      ],
+      "fingerprint": {
+        "avgSentenceLength": [
+          10,
+          24
+        ],
+        "metaphorDensity": [
+          0.3,
+          2.5
+        ],
+        "dialogueRate": [
+          0,
+          15
+        ]
+      }
+    },
+    "copy": {
+      "id": "copy",
+      "name": "文案 / 公号文",
+      "en": "COPYWRITING",
+      "desc": "开头要抓住人，中间要有东西，结尾要落在一个行动或感受上。",
+      "structure": [
+        "钩子",
+        "痛点或场景",
+        "展开与例证",
+        "转折",
+        "落点"
+      ],
+      "roles": [
+        {
+          "id": "hook",
+          "name": "钩子",
+          "goal": "用一句话让人想继续读"
+        },
+        {
+          "id": "pain",
+          "name": "痛点或场景",
+          "goal": "让读者认出自己"
+        },
+        {
+          "id": "body",
+          "name": "展开与例证",
+          "goal": "给具体的故事、细节或理由"
+        },
+        {
+          "id": "turn",
+          "name": "转折",
+          "goal": "给一个新角度，不落俗套"
+        },
+        {
+          "id": "close",
+          "name": "落点",
+          "goal": "收在一句能被记住的话或一个行动上"
+        }
+      ],
+      "defaults": {
+        "paragraphs": 4,
+        "charsPerPara": 140
+      },
+      "styleHints": [
+        "开头不超过两句",
+        "具体胜过华丽",
+        "落点要小"
+      ],
+      "fingerprint": {
+        "avgSentenceLength": [
+          8,
+          20
+        ],
+        "metaphorDensity": [
+          0.2,
+          2
+        ],
+        "dialogueRate": [
+          0,
+          25
+        ]
+      }
+    },
+    "review": {
+      "id": "review",
+      "name": "评论 / 杂文",
+      "en": "REVIEW",
+      "desc": "有观点、有例子、有反驳，最后落回自己的判断。",
+      "structure": [
+        "切题",
+        "立论",
+        "举例",
+        "反驳",
+        "收束"
+      ],
+      "roles": [
+        {
+          "id": "opening",
+          "name": "切题",
+          "goal": "从一个具体现象或问题切入"
+        },
+        {
+          "id": "thesis",
+          "name": "立论",
+          "goal": "说清自己的判断，不含糊"
+        },
+        {
+          "id": "evidence",
+          "name": "举例",
+          "goal": "用具体作品或事例支撑"
+        },
+        {
+          "id": "counter",
+          "name": "反驳",
+          "goal": "认真对待反方，再回应"
+        },
+        {
+          "id": "close",
+          "name": "收束",
+          "goal": "回到判断，留一分余地"
+        }
+      ],
+      "defaults": {
+        "paragraphs": 5,
+        "charsPerPara": 170
+      },
+      "styleHints": [
+        "观点要能一句话说清",
+        "例子要具体",
+        "反驳要真诚"
+      ],
+      "fingerprint": {
+        "avgSentenceLength": [
+          14,
+          30
+        ],
+        "metaphorDensity": [
+          0.3,
+          3
+        ],
+        "dialogueRate": [
+          0,
+          10
+        ]
+      }
+    }
+  }
+}

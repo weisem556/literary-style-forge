@@ -1,0 +1,166 @@
+{
+  "version": "1.0.0",
+  "dimensions": [
+    {
+      "key": "rhythm",
+      "name": "句式节奏",
+      "desc": "句子的长短、停顿、标点与呼吸感",
+      "hint": "读出声来，听它顺不顺"
+    },
+    {
+      "key": "imagery",
+      "name": "意象修辞",
+      "desc": "比喻、通感、象征，以及意象的密度与新鲜度",
+      "hint": "抽象情绪换成具体物象"
+    },
+    {
+      "key": "diction",
+      "name": "词语质地",
+      "desc": "口语或书面、文言或白话、颜色与感官词",
+      "hint": "一个准确的词胜过三个形容词"
+    },
+    {
+      "key": "viewpoint",
+      "name": "叙事视角",
+      "desc": "第一人称或第三人称、内聚焦或远观、叙述距离",
+      "hint": "谁在看，决定了读者看见什么"
+    },
+    {
+      "key": "structure",
+      "name": "结构手法",
+      "desc": "开合、线索、伏笔、留白与段落推进",
+      "hint": "每一段都要有它存在的理由"
+    },
+    {
+      "key": "dialogue",
+      "name": "对话白描",
+      "desc": "对话占比、提示语、动作与潜台词",
+      "hint": "让人物自己开口"
+    },
+    {
+      "key": "emotion",
+      "name": "情绪温度",
+      "desc": "克制或浓烈、悲喜、反讽与温度",
+      "hint": "越疼，越要平静"
+    },
+    {
+      "key": "ending",
+      "name": "结尾收束",
+      "desc": "戛然而止、余韵、反转或回望",
+      "hint": "结尾不总结"
+    }
+  ],
+  "fingerprintMetrics": [
+    {
+      "key": "avgSentenceLength",
+      "name": "平均句长",
+      "unit": "字",
+      "desc": "所有句子长度的平均值",
+      "better": "match"
+    },
+    {
+      "key": "shortRate",
+      "name": "短句率",
+      "unit": "%",
+      "desc": "不超过 8 个字的句子占比",
+      "better": "match"
+    },
+    {
+      "key": "longRate",
+      "name": "长句率",
+      "unit": "%",
+      "desc": "不少于 30 个字的句子占比",
+      "better": "match"
+    },
+    {
+      "key": "commaDensity",
+      "name": "逗号密度",
+      "unit": "/百字",
+      "desc": "每百字中的逗号数量",
+      "better": "match"
+    },
+    {
+      "key": "metaphorDensity",
+      "name": "比喻密度",
+      "unit": "/百字",
+      "desc": "每百字中「像/如/似/仿佛/宛如」等比喻标记的数量",
+      "better": "match"
+    },
+    {
+      "key": "dialogueRate",
+      "name": "对话占比",
+      "unit": "%",
+      "desc": "引号内文字占全文的比例",
+      "better": "match"
+    },
+    {
+      "key": "classicalRate",
+      "name": "文言词密度",
+      "unit": "/百字",
+      "desc": "每百字中文言虚词与古雅词的数量",
+      "better": "match"
+    },
+    {
+      "key": "oralRate",
+      "name": "口语词密度",
+      "unit": "/百字",
+      "desc": "每百字中口语词与语气词的数量",
+      "better": "match"
+    },
+    {
+      "key": "sensoryRate",
+      "name": "色彩感官词",
+      "unit": "/百字",
+      "desc": "每百字中颜色、气味、声音、触感词的数量",
+      "better": "match"
+    },
+    {
+      "key": "exclamationRate",
+      "name": "感叹句率",
+      "unit": "%",
+      "desc": "感叹句占全部句子的比例",
+      "better": "match"
+    },
+    {
+      "key": "questionRate",
+      "name": "问句率",
+      "unit": "%",
+      "desc": "问句占全部句子的比例",
+      "better": "match"
+    },
+    {
+      "key": "ellipsisRate",
+      "name": "省略号密度",
+      "unit": "/百字",
+      "desc": "每百字中省略号的数量",
+      "better": "match"
+    }
+  ],
+  "roundtable": {
+    "name": "文学家圆桌",
+    "selection": [
+      {
+        "id": "host",
+        "label": "主笔视角",
+        "desc": "与当前文风同源的文学家，看「像不像、够不够」"
+      },
+      {
+        "id": "contrast",
+        "label": "对照视角",
+        "desc": "风格互补或相反的文学家，看「有没有别的可能」"
+      },
+      {
+        "id": "craft",
+        "label": "文体把关",
+        "desc": "按文体要求把关的文学家，看「读不读得下去」"
+      }
+    ],
+    "synthesis": [
+      "先具体肯定一处写得好的地方",
+      "只指出「最值得改的一处」，不列清单",
+      "给一条能马上动手的修改建议",
+      "最后问用户下一步：继续 / 改一版 / 换风格"
+    ],
+    "disclaimer": "所有点评均为基于公开作品风格的创作性归纳，不是文学家本人言论，也不代表对其文学成就的评价。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "literary-style-forge",
+  "displayName": "文屿 WENYU · 文学写作工坊",
+  "version": "1.0.0",
+  "maintainer": "文屿 WENYU",
+  "description": "把文学作品的文笔学成可复用的写作能力：文笔指纹蒸馏、三种风格建议、逐段写作与逐段询问、多文学家圆桌点评、成稿与版权边界。",
+  "dataSources": {
+    "writers": ["references/writers.json", "references/writers.md"],
+    "genres": ["references/genres.json"],
+    "dimensions": ["references/dimensions.json", "references/style-dimensions.md"],
+    "roundtable": ["references/roundtable.json", "references/review-roundtable.md"],
+    "templates": ["references/workflow-templates.md"],
+    "copyright": ["references/sourcing-and-copyright.md"]
+  },
+  "scripts": {
+    "distill_style": "scripts/distill_style.js",
+    "recommend_styles": "scripts/recommend_styles.js",
+    "validate_data": "scripts/validate_data.js"
+  },
+  "allowedRegions": ["中国", "外国"],
+  "allowedGenres": ["novel", "essay", "letter", "copy", "review"],
+  "allowedPreferences": ["克制", "浓烈", "幽默", "诗意", "冷峻", "温暖"],
+  "extensionPoints": [
+    "新增文学家：改 references/writers.json（同时同步 wenyu/seed.js），再重跑 wenyu/export-skill-data.js",
+    "新增文体：改 references/genres.json（同时同步 wenyu/seed.js）",
+    "新增文笔维度或指纹指标：改 references/dimensions.json（同时同步 wenyu/seed.js）",
+    "新增点评视角：改 references/roundtable.json（同时同步 wenyu/seed.js）",
+    "新增工作流模板：改 references/workflow-templates.md"
+  ]
+}
